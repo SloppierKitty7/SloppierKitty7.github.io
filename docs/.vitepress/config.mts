@@ -18,8 +18,8 @@ export default defineConfig({
     // Vuetify ships CSS imports, so it must be bundled for SSR
     ssr: { noExternal: ['vuetify'] }
   },
-  title: 'My Website',
-  description: 'A VitePress site',
+  title: 'Kitty.fm',
+  description: 'Link website for SloppierKitty7',
   themeConfig: {
   }
 })
