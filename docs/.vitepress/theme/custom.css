@@ -1,0 +1,7 @@
+/* Hide VitePress's top bar (site title + nav links) on every page */
+.VPNav {
+  display: none !important;
+}
+:root {
+  --vp-nav-height: 0px;
+}

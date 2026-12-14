@@ -1,0 +1,16 @@
+/*
+ * Vuetify 4 puts its CSS in cascade layers, and VitePress's own styles are
+ * unlayered, so VitePress's resets (button, p, a, ul ...) would win.
+ * This hands styling of Vuetify elements back to Vuetify's layers.
+ */
+[class^="v-"],
+[class*=" v-"] {
+  all: revert-layer;
+}
+
+/* Same for Vuetify typography classes (text-display-*, text-headline-* ...) on headings */
+:is(h1, h2, h3, h4, h5, h6, p)[class*="text-"] {
+  font: revert-layer;
+  letter-spacing: revert-layer;
+  line-height: revert-layer;
+}
